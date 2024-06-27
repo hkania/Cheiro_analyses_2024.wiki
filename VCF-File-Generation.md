@@ -1,3 +1,5 @@
+These steps were carried out by Hannah Kania.
+
 # Associated Scripts
 
 # Relevant Data and Paths
