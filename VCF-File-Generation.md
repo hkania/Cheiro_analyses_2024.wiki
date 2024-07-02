@@ -1,9 +1,12 @@
 These steps were carried out by Hannah Kania.
 
-# Associated Scripts
-
-# Relevant Data and Paths
-* Paths are relative to the Duke Compute Cluster
+# Associated Data and Scripts.
+* See directory [here](https://github.com/hkania/Cheiro_analyses_2024/tree/main/vcf_generation).
+* See scripts [here](https://github.com/hkania/Cheiro_analyses_2024/tree/main/vcf_generation/scripts).
+  * See below for descriptions of the scripts and implementation.
+* See path overview [here](https://github.com/hkania/Cheiro_analyses_2024/tree/main/paths).
+  * Paths are relative to the Duke Compute Cluster.
+  * Uses metadata, fastq, results, reference_genome
 
 # Workflow
 ## Here is the basic workflow for running the `00_geno_submit_` scripts.
