@@ -46,4 +46,8 @@ These steps were carried out by Hannah Kania.
   * See [Next Steps](https://github.com/hkania/Cheiro_analyses_2024/wiki/Next-Steps) page for more information.
 
 # Considerations
-* Built from lessons learned while working with existing scripts courtesy of Jelmer W. Poelstra
+Built from lessons learned while working with existing scripts courtesy of Jelmer W. Poelstra
+* Be careful of where the variable directories are pointing.
+* When possible, be explicit in variable calling within scripts to avoid incongruences between the submission script and the running script.
+* Run the script step by step on one or two individuals prior to running the whole script on an individual to check how each step interacts with one another.
+* Use up-to-date software and have the /bin available so any user can access the software. Or make a conda environment that can be easily replicated with a .yml
