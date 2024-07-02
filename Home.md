@@ -6,7 +6,7 @@ Scripts can be found on the main repository page and were uploaded on July 2, 20
 
 Data can be found in the Duke Compute Cluster at various paths. Paths are outlined in the paths folder of the main repository. Analysis-specific paths are outlined on the associated analysis-specific wiki pages.
 
-## Job Overivew
+## Project Overview
 
 ### Basic Process
 1. Prep samples (see [Pre‐processing of RADseq Data](https://github.com/hkania/Cheiro_analyses_2024/wiki/Pre%E2%80%90processing-of-RADseq-Data) page)
