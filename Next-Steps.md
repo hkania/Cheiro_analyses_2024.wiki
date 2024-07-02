@@ -17,6 +17,7 @@ This page includes hand-off information for the next steps of the Cheiro analyse
 * The cheiro individual names can be found [here](metadata/double_samplenames.txt).
 * The specific run names can be found [here](metadata/full_dup_names.txt).
 * The task is to merge the resulting bam files, listed [here](https://github.com/hkania/Cheiro_analyses_2024/blob/main/vcf_generation/next_steps/dup_bams_need_merged.txt), based on which individual they came from.
+  * Path to BAMs on DCC: `/datacommons/yoderlab/users/hkania/cheiro/results/bam/final/`
 * You will need samtools, either as a conda environment (can use mapping_calling) or as a module on the DCC.
 * The command should be `samtools merge -rf` followed by all the BAM files for that individual cheiro
 
